@@ -1,5 +1,16 @@
 # clerk-svelte
 
+## 0.0.7
+
+### Patch Changes
+
+- Updated dependencies [8688239]
+- Updated dependencies [c7be307]
+- Updated dependencies [739ea48]
+- Updated dependencies [b38a526]
+- Updated dependencies [f701fd7]
+  - jazz-tools@0.21.0
+
 ## 0.0.6
 
 ### Patch Changes
